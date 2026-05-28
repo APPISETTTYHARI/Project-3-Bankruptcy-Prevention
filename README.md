@@ -41,7 +41,7 @@ Bankruptcy prediction is critical for financial institutions, investors, and pol
 ### Step 1 — Clone the Repository
 
 ```bash
-git clone https://github.com/APPISETTTYHARI/Project-3-Bankruptcy-Prevention.git
+git clone https://github.com/APPISETTYHARI/Project-3-Bankruptcy-Prevention.git
 cd Project-3-Bankruptcy-Prevention
 ```
 
