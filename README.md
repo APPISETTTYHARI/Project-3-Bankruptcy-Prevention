@@ -19,7 +19,6 @@ Bankruptcy prediction is critical for financial institutions, investors, and pol
 | `bankruptcy_model.pkl` | Pre-trained ML model (ready to use!) |
 | `app.py` | Streamlit deployment app with charts & visualizations |
 | `Bankruptcy_Prevention_Project_Objective.docx` | Business objective document |
-| `project 3 deployment one.png` | Deployment screenshot |
 
 ---
 
@@ -77,12 +76,6 @@ Click **"Predict"** to get:
 1. ✅ **Prediction Result** — Bankruptcy or Non-Bankruptcy with color-coded alert
 2. 📊 **Prediction Confidence** — Horizontal bar chart showing probability for each class
 3. 📈 **Risk Profile Chart** — Bar chart visualizing all 6 risk factors (green = low, red = high)
-
----
-
-## 📸 Deployment Screenshot
-
-![Deployment Screenshot](project%203%20deployment%20one.png)
 
 ---
 
